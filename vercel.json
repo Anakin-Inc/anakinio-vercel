@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "env": {
+    "ANAKIN_API_KEY": "@anakin_api_key",
+    "OPENAI_API_KEY": "@openai_api_key"
+  }
+}
